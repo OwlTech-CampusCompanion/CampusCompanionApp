@@ -1,9 +1,31 @@
 import { Text, View, Image, Pressable, ScrollView,} from "react-native";
 import { globalStyles } from "../../../styles/global";
 import { router } from "expo-router/build/global-state/router";
+import { useAuth } from "../../context/AuthContext";
+import { useState } from "react";
 import AnimatedButton from "../../app/components/AnimatedButton";
 
 export default function SettingsScreen() {
+
+    const { logout } = useAuth();
+    const [isLoading, setIsLoading ] = useState(false);
+
+    const handleLogout = async () => {
+        setIsLoading(true);
+
+        try {
+
+        // Log the user out here
+        await logout();
+        router.replace("/");
+        } catch (error) {
+
+        console.error("Logout failed:", error);
+        } finally {
+        setIsLoading(false);
+        }
+    };
+
     return (
         <ScrollView>
             <View style={globalStyles.container}>
@@ -19,7 +41,7 @@ export default function SettingsScreen() {
                 </View>
                 <View style={globalStyles.settingsTabs}>
                     <AnimatedButton
-                        onPress={() => router.push("/(tabs)/notification")}
+                        onPress={() => router.push("/notification")}
                         style={globalStyles.settingsTab}
                     >
                     <Text style={globalStyles.settingsText}>Push Notifications</Text>
@@ -68,10 +90,11 @@ export default function SettingsScreen() {
                     </Pressable>
                 </View>
                 <AnimatedButton
-                    onPress={() => router.push("/")}
+                    onPress={handleLogout}
+                    disabled={isLoading}
                     style={globalStyles.logoutButton}
                 >
-                    <Text style={globalStyles.buttonText}>Log Out</Text>
+                    <Text style={globalStyles.buttonText}>{isLoading ? "Logging out..." : "Log Out"}</Text>
                 </AnimatedButton>
             </View>
         </ScrollView>

@@ -1,12 +1,33 @@
-import { Text, View, Image, Pressable } from "react-native";
+import { Text, View, Image, } from "react-native";
 import { globalStyles } from "../../../styles/global";
 import { router } from "expo-router/build/global-state/router";
 import { useAuth } from "../../context/AuthContext";
+import { useState } from "react";
 import AnimatedButton from "../../app/components/AnimatedButton";
 
 export default function ProfileScreen() {
 
+  const { logout } = useAuth();
+  const [isLoading, setIsLoading ] = useState(false);
+
+  const handleLogout = async () => {
+    setIsLoading(true);
+
+    try {
+
+      // Log the user out here
+      await logout();
+      router.replace("/");
+    } catch (error) {
+
+      console.error("Logout failed:", error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
   const { user } = useAuth();
+
   return (
     <View style={globalStyles.container}>
       <View style={globalStyles.profileBackground}>
@@ -49,11 +70,12 @@ export default function ProfileScreen() {
       </View>
       <View>
         <AnimatedButton
-          onPress={() => router.replace("/")}
+          onPress={handleLogout}
+          disabled={isLoading}
           style={globalStyles.logoutButton}
         >
           <Text style={globalStyles.buttonText}>
-            Log Out
+            {isLoading ? "Logging out..." : "Log Out"}
           </Text>
         </AnimatedButton>
       </View>
