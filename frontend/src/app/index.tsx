@@ -106,7 +106,9 @@ export default function Index() {
           >
             <Text style={globalStyles.buttonText}>{isLoading ? "Loggin in..." : "Login"}</Text>
             </AnimatedButton>
-          <Text style={globalStyles.text}>Forgot password?</Text>
+          <Link href="/change-password" style={globalStyles.text}>
+            Forgot password?
+            </Link>
         </View>
         <View style={globalStyles.loginLinks}>
           <Text style={globalStyles.text}>Don't have an account? {" "}

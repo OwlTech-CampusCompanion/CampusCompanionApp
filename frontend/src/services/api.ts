@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "http://10.101.147.233:8080";
+const API_BASE_URL = "http://192.168.1.109:8080";
 
 
 export type AuthResponse = {

@@ -47,12 +47,13 @@ export default function SettingsScreen() {
                     <Text style={globalStyles.settingsText}>Push Notifications</Text>
                     <Text style={globalStyles.settingsText}>{">"}</Text>
                     </AnimatedButton>
-                    <Pressable
+                    <AnimatedButton
+                        onPress={() => router.push("/appearance")}
                         style={globalStyles.settingsTab}
                     >
                     <Text style={globalStyles.settingsText}>Appearance</Text>
                     <Text style={globalStyles.settingsText}>{">"}</Text>
-                    </Pressable>
+                    </AnimatedButton>
                     <View style={globalStyles.settingsHolder}>
                         <Text style={globalStyles.h4}>
                             ACCOUNT
@@ -65,29 +66,32 @@ export default function SettingsScreen() {
                     <Text style={globalStyles.settingsText}>Edit Profile</Text>
                     <Text style={globalStyles.settingsText}>{">"}</Text>
                     </AnimatedButton>
-                    <Pressable
+                    <AnimatedButton
+                        onPress={() => router.push("/change-password")}
                         style={globalStyles.settingsTab}
                     >
                     <Text style={globalStyles.settingsText}>Change Password</Text>
                     <Text style={globalStyles.settingsText}>{">"}</Text>
-                    </Pressable>
+                    </AnimatedButton>
                     <View style={globalStyles.settingsHolder}>
                         <Text style={globalStyles.h4}>
                             ABOUT
                         </Text>
                     </View>
-                    <Pressable
+                    <AnimatedButton
+                        onPress={() => router.push("/privacy-policy")}
                         style={globalStyles.settingsTab}
                     >
                     <Text style={globalStyles.settingsText}>Privacy Policy</Text>
                     <Text style={globalStyles.settingsText}>{">"}</Text>
-                    </Pressable>
-                    <Pressable
+                    </AnimatedButton>
+                    <AnimatedButton
+                        onPress={() => router.push("/about")}
                         style={globalStyles.settingsTab}
                     >
                     <Text style={globalStyles.settingsText}>About Campus Companion</Text>
                     <Text style={globalStyles.settingsText}>{">"}</Text>
-                    </Pressable>
+                    </AnimatedButton>
                 </View>
                 <AnimatedButton
                     onPress={handleLogout}

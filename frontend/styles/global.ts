@@ -949,4 +949,790 @@ export const globalStyles = StyleSheet.create({
         padding: 10,
         marginTop: 40,
     },
+
+
+    // ==================================================
+    // PRIVACY POLICY SCREEN
+    // ==================================================
+    privacyContainer: {
+        flex: 1,
+        backgroundColor: "#FFFFFF",
+    },
+
+    privacyHeader: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between",
+        paddingHorizontal: 20,
+        paddingVertical: 15,
+        borderBottomWidth: 1,
+        borderBottomColor: "#EEEEEE",
+    },
+
+    privacyBackButton: {
+        width: 40,
+        height: 40,
+        alignItems: "center",
+        justifyContent: "center",
+    },
+
+    privacyHeaderTitle: {
+        fontSize: 20,
+        fontWeight: "bold",
+        color: "#222222",
+    },
+
+    privacyHeaderSpacer: {
+        width: 40,
+    },
+
+    privacyScrollContent: {
+        padding: 16,
+        paddingBottom: 35,
+    },
+
+    privacyHero: {
+        alignItems: "center",
+        paddingVertical: 25,
+        paddingHorizontal: 15,
+    },
+
+    privacyHeroIcon: {
+        width: 75,
+        height: 75,
+        borderRadius: 40,
+        backgroundColor: "#FFFCF2",
+        alignItems: "center",
+        justifyContent: "center",
+        marginBottom: 15,
+    },
+
+    privacyHeroTitle: {
+        fontSize: 25,
+        fontWeight: "bold",
+        color: "#222222",
+        textAlign: "center",
+        marginBottom: 10,
+    },
+
+    privacyHeroDescription: {
+        fontSize: 15,
+        color: "#666666",
+        textAlign: "center",
+        lineHeight: 22,
+        paddingHorizontal: 10,
+    },
+
+    privacyUpdatedBadge: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 6,
+        backgroundColor: "#FFFCF2",
+        borderRadius: 20,
+        paddingHorizontal: 12,
+        paddingVertical: 8,
+        marginTop: 18,
+    },
+
+    privacyUpdatedText: {
+        fontSize: 12,
+        fontWeight: "600",
+        color: "#8A6A13",
+    },
+
+    privacyNoticeCard: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 12,
+        backgroundColor: "#FFFCF2",
+        borderWidth: 1,
+        borderColor: "#F0E2B5",
+        borderRadius: 14,
+        padding: 15,
+        marginBottom: 18,
+    },
+
+    privacyNoticeText: {
+        flex: 1,
+        fontSize: 14,
+        color: "#444444",
+        lineHeight: 21,
+    },
+
+    privacySectionCard: {
+        backgroundColor: "#FFFFFF",
+        borderRadius: 16,
+        borderWidth: 1,
+        borderColor: "#EAEAEA",
+        padding: 16,
+        marginBottom: 15,
+
+        shadowColor: "#000000",
+        shadowOffset: {
+            width: 0,
+            height: 3,
+        },
+        shadowOpacity: 0.08,
+        shadowRadius: 5,
+        elevation: 4,
+    },
+
+    privacySectionHeader: {
+        flexDirection: "row",
+        alignItems: "center",
+        marginBottom: 15,
+        gap: 12,
+    },
+
+    privacySectionIcon: {
+        width: 43,
+        height: 43,
+        borderRadius: 12,
+        backgroundColor: "#FFFCF2",
+        alignItems: "center",
+        justifyContent: "center",
+    },
+
+    privacySectionHeading: {
+        flex: 1,
+    },
+
+    privacySectionNumber: {
+        fontSize: 11,
+        fontWeight: "bold",
+        color: "#B58A12",
+        marginBottom: 3,
+    },
+
+    privacySectionTitle: {
+        fontSize: 18,
+        fontWeight: "bold",
+        color: "#222222",
+    },
+
+    privacySectionContent: {
+        fontSize: 14,
+        color: "#444444",
+        lineHeight: 22,
+    },
+
+    privacyBulletContainer: {
+        gap: 11,
+        marginTop: 12,
+    },
+
+    privacyBulletRow: {
+        flexDirection: "row",
+        alignItems: "flex-start",
+        gap: 10,
+    },
+
+    privacyBulletDot: {
+        width: 7,
+        height: 7,
+        borderRadius: 4,
+        backgroundColor: "#C69B19",
+        marginTop: 7,
+    },
+
+    privacyBulletText: {
+        flex: 1,
+        fontSize: 14,
+        color: "#444444",
+        lineHeight: 21,
+    },
+
+    privacySectionFooter: {
+        fontSize: 13,
+        color: "#777777",
+        lineHeight: 20,
+        marginTop: 14,
+        fontStyle: "italic",
+    },
+
+    privacyClosingCard: {
+        alignItems: "center",
+        backgroundColor: "#FFFCF2",
+        borderRadius: 16,
+        borderWidth: 1,
+        borderColor: "#F0E2B5",
+        padding: 22,
+        marginTop: 5,
+    },
+
+    privacyClosingTitle: {
+        fontSize: 18,
+        fontWeight: "bold",
+        color: "#222222",
+        textAlign: "center",
+        marginTop: 12,
+        marginBottom: 8,
+    },
+
+    privacyClosingText: {
+        fontSize: 14,
+        color: "#555555",
+        textAlign: "center",
+        lineHeight: 21,
+    },
+
+    privacyFooterText: {
+        fontSize: 13,
+        color: "#888888",
+        textAlign: "center",
+        lineHeight: 21,
+        marginTop: 22,
+    },
+
+
+    // ==================================================
+    // ABOUT CAMPUS COMPANION SCREEN
+    // ==================================================
+    aboutHeader: {
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between",
+        paddingHorizontal: 15,
+        paddingVertical: 12,
+        borderBottomWidth: 1,
+        borderBottomColor: "#EEEEEE",
+    },
+
+    aboutBackButton: {
+        width: 40,
+        height: 40,
+        justifyContent: "center",
+    },
+
+    aboutHeaderTitle: {
+        fontSize: 18,
+        fontWeight: "bold",
+        color: "#222222",
+    },
+
+    aboutHeaderSpacer: {
+        width: 40,
+    },
+
+    aboutScrollContent: {
+        padding: 16,
+        paddingBottom: 40,
+    },
+
+    aboutHero: {
+        alignItems: "center",
+        paddingVertical: 25,
+        marginBottom: 15,
+    },
+
+    aboutHeroIcon: {
+        width: 90,
+        height: 90,
+        borderRadius: 45,
+        backgroundColor: "#FFF8E5",
+        alignItems: "center",
+        justifyContent: "center",
+        marginBottom: 15,
+        borderWidth: 1,
+        borderColor: "#E8D49A",
+    },
+
+    aboutHeroTitle: {
+        fontSize: 27,
+        fontWeight: "bold",
+        color: "#222222",
+        marginBottom: 5,
+    },
+
+    aboutHeroSubtitle: {
+        fontSize: 16,
+        color: "#666666",
+    },
+
+    aboutTeamBadge: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 6,
+        backgroundColor: "#FFF8E5",
+        paddingHorizontal: 12,
+        paddingVertical: 8,
+        borderRadius: 20,
+        marginTop: 15,
+    },
+
+    aboutTeamBadgeText: {
+        color: "#8A6A13",
+        fontWeight: "bold",
+        fontSize: 13,
+    },
+
+    aboutIntroCard: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 12,
+        backgroundColor: "black",
+        borderRadius: 16,
+        padding: 18,
+        marginBottom: 25,
+    },
+
+    aboutIntroText: {
+        flex: 1,
+        color: "white",
+        fontSize: 14,
+        lineHeight: 22,
+    },
+
+    aboutSectionHeading: {
+        fontSize: 21,
+        fontWeight: "bold",
+        color: "#222222",
+        marginBottom: 12,
+        marginTop: 10,
+    },
+
+    aboutSectionCard: {
+        backgroundColor: "white",
+        borderRadius: 16,
+        padding: 16,
+        marginBottom: 14,
+        borderWidth: 1,
+        borderColor: "#EEEEEE",
+        elevation: 3,
+        shadowColor: "#000000",
+        shadowOffset: {
+            width: 0,
+            height: 3,
+        },
+        shadowOpacity: 0.08,
+        shadowRadius: 5,
+    },
+
+    aboutSectionHeader: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 12,
+        marginBottom: 12,
+    },
+
+    aboutSectionIcon: {
+        width: 45,
+        height: 45,
+        borderRadius: 12,
+        backgroundColor: "#FFF8E5",
+        alignItems: "center",
+        justifyContent: "center",
+    },
+
+    aboutSectionHeadingText: {
+        flex: 1,
+    },
+
+    aboutSectionNumber: {
+        color: "#A17B17",
+        fontSize: 11,
+        fontWeight: "bold",
+        marginBottom: 3,
+    },
+
+    aboutSectionTitle: {
+        fontSize: 17,
+        fontWeight: "bold",
+        color: "#222222",
+    },
+
+    aboutSectionContent: {
+        fontSize: 14,
+        lineHeight: 22,
+        color: "#555555",
+    },
+
+    aboutTechnologyRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        paddingVertical: 12,
+        borderBottomWidth: 1,
+        borderBottomColor: "#EEEEEE",
+        gap: 12,
+    },
+
+    aboutTechnologyIcon: {
+        width: 42,
+        height: 42,
+        borderRadius: 12,
+        backgroundColor: "#FFF8E5",
+        alignItems: "center",
+        justifyContent: "center",
+    },
+
+    aboutTechnologyInfo: {
+        flex: 1,
+    },
+
+    aboutTechnologyName: {
+        fontSize: 15,
+        fontWeight: "bold",
+        color: "#222222",
+    },
+
+    aboutTechnologyDescription: {
+        fontSize: 13,
+        color: "#777777",
+        marginTop: 3,
+    },
+
+    aboutClosingCard: {
+        alignItems: "center",
+        backgroundColor: "black",
+        borderRadius: 16,
+        padding: 22,
+        marginTop: 15,
+    },
+
+    aboutClosingTitle: {
+        color: "white",
+        fontSize: 18,
+        fontWeight: "bold",
+        marginTop: 12,
+        marginBottom: 8,
+        textAlign: "center",
+    },
+
+    aboutClosingText: {
+        color: "#DDDDDD",
+        fontSize: 14,
+        lineHeight: 22,
+        textAlign: "center",
+    },
+
+    aboutFooter: {
+        textAlign: "center",
+        color: "#888888",
+        fontSize: 12,
+        lineHeight: 20,
+        marginTop: 25,
+    },
+
+
+    // ==================================================
+    // CHANGE PASSWORD SCREEN
+    // ==================================================
+    passwordScrollContent: {
+        padding: 16,
+        paddingBottom: 40,
+    },
+
+    passwordHero: {
+        alignItems: "center",
+        paddingVertical: 25,
+        marginBottom: 10,
+    },
+
+    passwordHeroIcon: {
+        width: 85,
+        height: 85,
+        borderRadius: 45,
+        backgroundColor: "#FFF8E5",
+        borderWidth: 1,
+        borderColor: "#E8D49A",
+        alignItems: "center",
+        justifyContent: "center",
+        marginBottom: 15,
+    },
+
+    passwordHeroTitle: {
+        fontSize: 23,
+        fontWeight: "bold",
+        color: "#222222",
+        marginBottom: 8,
+    },
+
+    passwordHeroDescription: {
+        fontSize: 14,
+        color: "#777777",
+        textAlign: "center",
+        lineHeight: 21,
+    },
+
+    passwordCard: {
+        backgroundColor: "white",
+        borderRadius: 16,
+        padding: 18,
+        borderWidth: 1,
+        borderColor: "#EEEEEE",
+        elevation: 3,
+        shadowColor: "#000000",
+        shadowOffset: {
+            width: 0,
+            height: 3,
+        },
+        shadowOpacity: 0.08,
+        shadowRadius: 5,
+    },
+
+    passwordField: {
+        marginBottom: 18,
+    },
+
+    passwordLabel: {
+        fontSize: 14,
+        fontWeight: "bold",
+        color: "#333333",
+        marginBottom: 8,
+    },
+
+    passwordInputHolder: {
+        flexDirection: "row",
+        alignItems: "center",
+        borderWidth: 1,
+        borderColor: "#DDDDDD",
+        borderRadius: 10,
+        paddingHorizontal: 12,
+        backgroundColor: "#FAFAFA",
+        height: 52,
+    },
+
+    passwordInput: {
+        flex: 1,
+        fontSize: 15,
+        color: "#222222",
+    },
+
+    passwordRequirements: {
+        backgroundColor: "#FFF8E5",
+        padding: 14,
+        borderRadius: 10,
+        marginTop: 5,
+        marginBottom: 20,
+    },
+
+    passwordRequirementsTitle: {
+        fontSize: 14,
+        fontWeight: "bold",
+        color: "#8A6A13",
+        marginBottom: 8,
+    },
+
+    passwordRequirementText: {
+        fontSize: 13,
+        color: "#666666",
+        lineHeight: 22,
+    },
+
+    passwordDisabledButton: {
+        backgroundColor: "#999999",
+        borderRadius: 12,
+        height: 50,
+        alignItems: "center",
+        justifyContent: "center",
+    },
+
+    passwordDisabledButtonText: {
+        color: "white",
+        fontSize: 16,
+        fontWeight: "bold",
+    },
+
+    passwordComingSoon: {
+        color: "#888888",
+        fontSize: 12,
+        textAlign: "center",
+        marginTop: 12,
+    },
+
+    passwordNotice: {
+        flexDirection: "row",
+        gap: 12,
+        backgroundColor: "black",
+        borderRadius: 14,
+        padding: 16,
+        marginTop: 20,
+    },
+
+    passwordNoticeInfo: {
+        flex: 1,
+    },
+
+    passwordNoticeTitle: {
+        color: "white",
+        fontWeight: "bold",
+        fontSize: 15,
+        marginBottom: 5,
+    },
+
+    passwordNoticeText: {
+        color: "#DDDDDD",
+        fontSize: 13,
+        lineHeight: 20,
+    },
+
+
+appearanceScrollContent: {
+  paddingHorizontal: 20,
+  paddingTop: 20,
+  paddingBottom: 35,
+},
+
+appearanceHero: {
+  alignItems: "center",
+  marginBottom: 30,
+},
+
+appearanceHeroIcon: {
+  width: 65,
+  height: 65,
+  borderRadius: 22,
+  backgroundColor: "#F8F1DF",
+  justifyContent: "center",
+  alignItems: "center",
+  marginBottom: 14,
+},
+
+appearanceHeroTitle: {
+  fontSize: 21,
+  fontWeight: "700",
+  color: "#171717",
+  textAlign: "center",
+  marginBottom: 8,
+},
+
+appearanceHeroDescription: {
+  fontSize: 14,
+  color: "#777",
+  textAlign: "center",
+  lineHeight: 21,
+  paddingHorizontal: 15,
+},
+
+appearanceSection: {
+  marginBottom: 25,
+},
+
+appearanceSectionTitle: {
+  fontSize: 12,
+  fontWeight: "700",
+  color: "#888",
+  letterSpacing: 1,
+  marginBottom: 11,
+  marginLeft: 3,
+},
+
+appearanceCard: {
+  backgroundColor: "#FFFFFF",
+  borderRadius: 16,
+  paddingHorizontal: 15,
+  borderWidth: 1,
+  borderColor: "#EEEEEE",
+  shadowColor: "#000",
+  shadowOffset: { width: 0, height: 2 },
+  shadowOpacity: 0.05,
+  shadowRadius: 5,
+  elevation: 2,
+},
+
+appearanceThemeOption: {
+  flexDirection: "row",
+  alignItems: "center",
+  paddingVertical: 16,
+},
+
+appearanceUnavailable: {
+  opacity: 0.65,
+},
+
+appearanceThemeIcon: {
+  width: 42,
+  height: 42,
+  borderRadius: 12,
+  backgroundColor: "#F1F1F1",
+  justifyContent: "center",
+  alignItems: "center",
+  marginRight: 13,
+},
+
+appearanceThemeInfo: {
+  flex: 1,
+},
+
+appearanceThemeTitle: {
+  fontSize: 15,
+  fontWeight: "600",
+  color: "#222",
+  marginBottom: 4,
+},
+
+appearanceThemeDescription: {
+  fontSize: 12,
+  color: "#888",
+},
+
+appearanceDivider: {
+  height: 1,
+  backgroundColor: "#EEEEEE",
+},
+
+appearanceComingSoonBadge: {
+  backgroundColor: "#F3F3F3",
+  borderRadius: 20,
+  paddingHorizontal: 10,
+  paddingVertical: 5,
+  marginLeft: 8,
+},
+
+appearanceComingSoonText: {
+  fontSize: 10,
+  fontWeight: "600",
+  color: "#888",
+},
+
+appearanceFeatureOption: {
+  flexDirection: "row",
+  alignItems: "center",
+  paddingVertical: 17,
+},
+
+appearanceFeatureIcon: {
+  width: 42,
+  height: 42,
+  borderRadius: 12,
+  backgroundColor: "#F1F1F1",
+  justifyContent: "center",
+  alignItems: "center",
+  marginRight: 13,
+},
+
+appearanceNotice: {
+  flexDirection: "row",
+  alignItems: "flex-start",
+  backgroundColor: "#FBF7EC",
+  borderRadius: 14,
+  padding: 16,
+  marginTop: 2,
+},
+
+appearanceNoticeContent: {
+  flex: 1,
+  marginLeft: 10,
+},
+
+appearanceNoticeTitle: {
+  fontSize: 14,
+  fontWeight: "700",
+  color: "#333",
+  marginBottom: 6,
+},
+
+appearanceNoticeText: {
+  fontSize: 12,
+  color: "#777",
+  lineHeight: 19,
+},
+
+appearanceFooter: {
+  textAlign: "center",
+  fontSize: 11,
+  color: "#AAAAAA",
+  marginTop: 25,
+},
+
 });

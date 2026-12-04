@@ -1,4 +1,4 @@
-import { Text, View, Image, TextInput, Keyboard, ScrollView, TouchableWithoutFeedback, Alert,  } from "react-native";
+import { Text, View, Image, TextInput, Keyboard, TouchableWithoutFeedback, Alert,  } from "react-native";
 import { globalStyles } from "../../styles/global";
 import { Link, router } from "expo-router";
 import { useState } from "react";
@@ -88,7 +88,6 @@ export default function Signup() {
 
   // SignUp UI
   return (
-    <ScrollView>
       <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
         <View style={globalStyles.container}>
           <View style={globalStyles.logoBackground}>
@@ -180,6 +179,5 @@ export default function Signup() {
           </View>
         </View>
       </TouchableWithoutFeedback>
-    </ScrollView>
   );
 }
