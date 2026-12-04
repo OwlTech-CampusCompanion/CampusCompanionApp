@@ -1,9 +1,9 @@
-package com.CampusCompanion.backend.service;
+package com.campuscompanion.backend.service;
 
-import com.CampusCompanion.backend.dto.DirectionsDtos.*;
-import com.CampusCompanion.backend.exception.ApiException;
-import com.CampusCompanion.backend.model.Building;
-import com.CampusCompanion.backend.repository.BuildingRepository;
+import com.campuscompanion.backend.dto.DirectionsDtos.*;
+import com.campuscompanion.backend.exception.ApiException;
+import com.campuscompanion.backend.model.Building;
+import com.campuscompanion.backend.repository.BuildingRepository;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.client.SimpleClientHttpRequestFactory;

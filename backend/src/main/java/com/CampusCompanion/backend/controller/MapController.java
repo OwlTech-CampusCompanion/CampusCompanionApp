@@ -1,7 +1,7 @@
-package com.CampusCompanion.backend.controller;
+package com.campuscompanion.backend.controller;
 
-import com.CampusCompanion.backend.dto.DirectionsDtos.DirectionsResponse;
-import com.CampusCompanion.backend.service.DirectionsService;
+import com.campuscompanion.backend.dto.DirectionsDtos.DirectionsResponse;
+import com.campuscompanion.backend.service.DirectionsService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;

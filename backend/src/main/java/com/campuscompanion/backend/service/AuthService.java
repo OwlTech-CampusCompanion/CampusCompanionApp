@@ -1,10 +1,10 @@
-package com.CampusCompanion.backend.service;
+package com.campuscompanion.backend.service;
 
-import com.CampusCompanion.backend.dto.AuthDtos.*;
-import com.CampusCompanion.backend.exception.ApiException;
-import com.CampusCompanion.backend.model.User;
-import com.CampusCompanion.backend.repository.UserRepository;
-import com.CampusCompanion.backend.security.JwtService;
+import com.campuscompanion.backend.dto.AuthDtos.*;
+import com.campuscompanion.backend.exception.ApiException;
+import com.campuscompanion.backend.model.User;
+import com.campuscompanion.backend.repository.UserRepository;
+import com.campuscompanion.backend.security.JwtService;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;

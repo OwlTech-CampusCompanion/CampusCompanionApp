@@ -1,9 +1,9 @@
-package com.CampusCompanion.backend.service;
+package com.campuscompanion.backend.service;
 
-import com.CampusCompanion.backend.dto.EventDtos.*;
-import com.CampusCompanion.backend.exception.ApiException;
-import com.CampusCompanion.backend.model.*;
-import com.CampusCompanion.backend.repository.*;
+import com.campuscompanion.backend.dto.EventDtos.*;
+import com.campuscompanion.backend.exception.ApiException;
+import com.campuscompanion.backend.model.*;
+import com.campuscompanion.backend.repository.*;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
