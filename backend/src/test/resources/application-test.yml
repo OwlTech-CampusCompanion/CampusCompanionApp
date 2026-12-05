@@ -5,3 +5,6 @@ app:
   rate-limit:
     auth-per-minute: 1000
     general-per-minute: 100000
+dining:
+  import:
+    enabled: false
