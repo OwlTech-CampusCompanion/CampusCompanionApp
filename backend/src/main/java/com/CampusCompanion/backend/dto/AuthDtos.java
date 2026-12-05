@@ -1,4 +1,4 @@
-package com.CampusCompanion.backend.dto;
+package com.campuscompanion.backend.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

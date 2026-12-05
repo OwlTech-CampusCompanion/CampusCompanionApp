@@ -1,6 +1,6 @@
-package com.CampusCompanion.backend.security;
+package com.campuscompanion.backend.security;
 
-import com.CampusCompanion.backend.repository.UserRepository;
+import com.campuscompanion.backend.repository.UserRepository;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
