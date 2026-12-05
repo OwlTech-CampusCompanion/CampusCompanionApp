@@ -15,4 +15,7 @@ public class ShuttleController {
 
     @GetMapping("/routes")
     public List<RouteResponse> routes() { return service.routes(); }
+
+    @GetMapping("/buses")
+    public List<BusResponse> buses() { return service.buses(); }
 }

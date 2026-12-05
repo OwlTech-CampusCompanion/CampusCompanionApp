@@ -5,6 +5,7 @@ import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowCallbackHandler;
 import org.springframework.stereotype.Service;
 
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -40,5 +41,15 @@ public class ShuttleService {
                             rs.getString("color"), rs.getString("hours"), rs.getString("path"),
                             stopsByRoute.getOrDefault(id, List.of()));
                 });
+    }
+
+    /** Only buses that reported within the last 2 minutes, so stale buses disappear. */
+    public List<BusResponse> buses() {
+        return jdbc.query("select bus_id, name, route_slug, latitude, longitude, heading, speed, updated_at "
+                + "from bus_positions where updated_at > now() - interval '2 minutes' order by name",
+                (rs, i) -> new BusResponse(rs.getString("bus_id"), rs.getString("name"),
+                        rs.getString("route_slug"), rs.getDouble("latitude"), rs.getDouble("longitude"),
+                        (Double) rs.getObject("heading"), (Double) rs.getObject("speed"),
+                        rs.getObject("updated_at", OffsetDateTime.class).toInstant()));
     }
 }
