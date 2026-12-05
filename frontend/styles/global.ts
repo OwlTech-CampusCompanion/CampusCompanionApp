@@ -630,19 +630,20 @@ export const globalStyles = StyleSheet.create({
     // ==================================================
     // SHUTTLE SCREEN
     // ==================================================
+    
     shuttlePressable: {
         justifyContent: "center",
         flexDirection: "row",
-        gap: 6
+        gap: 10,
+        paddingHorizontal: 10,
     },
 
     shuttlePress: {
         backgroundColor: "black",
         borderRadius: 16,
-        width: 175,
+        flex: 1,
         alignItems: "center",
 
-        // iOS shadow
         shadowColor: "#000000",
         shadowOffset: {
             width: 0,
@@ -651,7 +652,6 @@ export const globalStyles = StyleSheet.create({
         shadowOpacity: 0.12,
         shadowRadius: 6,
 
-        // Andriod shadow
         elevation: 6,
     },
 
@@ -665,55 +665,54 @@ export const globalStyles = StyleSheet.create({
         fontSize: 20,
         color: "white",
         fontWeight: "bold",
-        padding: 15
+        padding: 15,
     },
 
     shuttleTabs: {
         flexDirection: "column",
-        justifyContent: "center",
         gap: 6,
     },
 
     shuttleCard: {
-        borderRadius: 16,
-        backgroundColor: "black",
-        justifyContent: "space-between",
-        flexDirection: "row",
-        padding: 10,
-        margin: 10,
-        height: 120,
+    borderRadius: 16,
+    backgroundColor: "black",
+    flexDirection: "row",
+    alignItems: "flex-start",
+    padding: 14,
+    marginHorizontal: 10,
+    marginVertical: 6,
+    minHeight: 110,
 
-        // iOS shadow
-        shadowColor: "#000000",
-        shadowOffset: {
-            width: 0,
-            height: 6,
-        },
-        shadowOpacity: 0.4,
-        shadowRadius: 10,
+    shadowColor: "#000000",
+    shadowOffset: {
+        width: 0,
+        height: 6,
+    },
+    shadowOpacity: 0.4,
+    shadowRadius: 10,
 
-        // Andriod shadow
-        elevation: 10,
+    elevation: 10,
     },
 
     shuttleImage: {
-        marginLeft: 10,
         width: 50,
         height: 50,
-        padding: 10,
-        margin: "auto"
+        resizeMode: "contain",
+        marginRight: 12,
     },
 
     shuttleInfo: {
-        justifyContent: "space-evenly",
-        flexDirection: "column",
-        alignItems: "center"
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "flex-start",
+    gap: 6,
     },
 
     shuttleName: {
         color: "white",
         fontWeight: "bold",
         fontSize: 16,
+        flexShrink: 1,
     },
 
     shuttleDate: {
@@ -722,19 +721,57 @@ export const globalStyles = StyleSheet.create({
     },
 
     shuttleTime: {
-        color: "white",
-        fontSize: 14,
+    color: "white",
+    fontSize: 12,
+    lineHeight: 18,
     },
 
     liveTime: {
         alignItems: "center",
         justifyContent: "center",
+        marginLeft: 8,
     },
 
     liveText: {
         color: "white",
         fontWeight: "bold",
-        fontSize: 20
+        fontSize: 20,
+    },
+
+    shuttleExpanded: {
+        backgroundColor: "#F2F2F2",
+        borderRadius: 14,
+        marginHorizontal: 10,
+        marginTop: -2,
+        marginBottom: 10,
+        padding: 15,
+    },
+
+    shuttleExpandedTitle: {
+        fontSize: 16,
+        fontWeight: "bold",
+        color: "black",
+        marginBottom: 8,
+        marginTop: 5,
+    },
+
+    shuttleExpandedText: {
+        fontSize: 14,
+        color: "black",
+        lineHeight: 22,
+    },
+
+    shuttleStop: {
+        flexDirection: "row",
+        alignItems: "center",
+        paddingVertical: 5,
+    },
+
+    shuttleStopNumber: {
+        fontSize: 14,
+        fontWeight: "bold",
+        color: "black",
+        width: 28,
     },
 
     // ==================================================

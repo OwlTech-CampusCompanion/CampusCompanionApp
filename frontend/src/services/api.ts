@@ -34,6 +34,26 @@ export type MenuItem = {
   date: string;
 };
 
+export type ShuttleStop = {
+  id: string;
+  name: string;
+  latitude: number;
+  longitude: number;
+  order: number;
+};
+
+export type ShuttleRoute = {
+  id: string;
+  slug: string;
+  name: string;
+  color: string;
+  hours: {
+    [day: string]: string[][];
+  };
+  path: number[][];
+  stops: ShuttleStop[];
+};
+
 export async function loginUser(
   email: string,
   password: string
@@ -92,4 +112,8 @@ export async function getDiningMenu(
   return apiRequest<MenuItem[]>(
     `/api/dining/${locationId}/menu${query}`
   );
+}
+
+export async function getShuttleRoutes(): Promise<ShuttleRoute[]> {
+  return apiRequest<ShuttleRoute[]>("/api/shuttle/routes");
 }
