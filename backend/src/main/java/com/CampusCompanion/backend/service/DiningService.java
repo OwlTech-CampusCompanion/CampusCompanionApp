@@ -56,6 +56,7 @@ public class DiningService {
                 b == null ? null : b.getName(),
                 b == null ? null : b.getLatitude(),
                 b == null ? null : b.getLongitude(),
+                d.getImageUrl(),
                 d.getHours());
     }
 }

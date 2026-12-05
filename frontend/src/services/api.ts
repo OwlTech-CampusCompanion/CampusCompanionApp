@@ -1,6 +1,7 @@
 
-const API_BASE_URL = "http://192.168.1.109:8080";
+import * as SecureStore from "expo-secure-store";
 
+const API_BASE_URL = "http://192.168.1.109:8080";
 
 export type AuthResponse = {
   token: string;
@@ -10,6 +11,27 @@ export type AuthResponse = {
     email: string;
     role: string;
   };
+};
+
+export type DiningLocation = {
+  id: string;
+  name: string;
+  buildingId: string | null;
+  buildingName: string | null;
+  latitude: number | null;
+  longitude: number | null;
+  imageUrl: string | null;
+  hours: {
+    [day: string]: string[][];
+  };
+};
+
+export type MenuItem = {
+  id: string;
+  name: string;
+  category: string;
+  mealPeriod: string;
+  date: string;
 };
 
 export async function loginUser(
@@ -26,12 +48,21 @@ export async function apiRequest<T>(
   endpoint: string,
   options: RequestInit = {}
 ): Promise<T> {
+  // Retrieve the JWT saved during login
+  const token = await SecureStore.getItemAsync("authToken");
+
+  // Prepare request headers
+  const headers = new Headers(options.headers);
+  headers.set("Content-Type", "application/json");
+
+  // Attach JWT when available
+  if (token) {
+    headers.set("Authorization", `Bearer ${token}`);
+  }
+
   const response = await fetch(`${API_BASE_URL}${endpoint}`, {
     ...options,
-    headers: {
-      "Content-Type": "application/json",
-      ...options.headers,
-    },
+    headers,
   });
 
   if (!response.ok) {
@@ -46,4 +77,19 @@ export async function apiRequest<T>(
   }
 
   return response.json() as Promise<T>;
+}
+
+export async function getDiningLocations(): Promise<DiningLocation[]> {
+  return apiRequest<DiningLocation[]>("/api/dining");
+}
+
+export async function getDiningMenu(
+  locationId: string,
+  date?: string
+): Promise<MenuItem[]> {
+  const query = date ? `?date=${encodeURIComponent(date)}` : "";
+
+  return apiRequest<MenuItem[]>(
+    `/api/dining/${locationId}/menu${query}`
+  );
 }

@@ -570,51 +570,63 @@ export const globalStyles = StyleSheet.create({
     // ==================================================
     // DINING SCREEN
     // ==================================================
-    diningCard: {
-        flexDirection: "row",
-        backgroundColor: "black",
-        borderRadius: 16,
-        padding: 10,
-        margin: 10,
+   diningCard: {
+    flexDirection: "row",
+    backgroundColor: "black",
+    borderRadius: 16,
+    padding: 10,
+    margin: 10,
+    alignItems: "center",
 
-        // iOS shadow
-        shadowColor: "#000000",
-        shadowOffset: {
-            width: 0,
-            height: 6,
-        },
-        shadowOpacity: 0.4,
-        shadowRadius: 10,
+    // iOS shadow
+    shadowColor: "#000000",
+    shadowOffset: {
+        width: 0,
+        height: 6,
+    },
+    shadowOpacity: 0.4,
+    shadowRadius: 10,
 
-        // Andriod shadow
-        elevation: 10,
+    // Android shadow
+    elevation: 10,
     },
 
     diningImage: {
-        marginLeft: 10,
+        marginLeft: 5,
         borderRadius: 16,
-        width: 150,
-        height: 130
+        width: 120,
+        height: 120,
     },
 
     diningInfo: {
-        marginLeft: 15,
-        justifyContent: "center"
+        flex: 1,
+        flexShrink: 1,
+        minWidth: 0,
+        marginLeft: 12,
+        marginRight: 5,
+        justifyContent: "center",
     },
 
     diningName: {
         fontWeight: "bold",
         color: "white",
+        flexShrink: 1,
+        flexWrap: "wrap",
     },
 
     diningTime: {
         color: "white",
+        flexShrink: 1,
+        flexWrap: "wrap",
+        marginTop: 5,
     },
 
     diningLocation: {
         color: "white",
+        flexShrink: 1,
+        flexWrap: "wrap",
+        marginTop: 5,
     },
-
     // ==================================================
     // SHUTTLE SCREEN
     // ==================================================
