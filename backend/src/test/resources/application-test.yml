@@ -8,3 +8,6 @@ app:
 dining:
   import:
     enabled: false
+shuttle:
+  live:
+    enabled: false
