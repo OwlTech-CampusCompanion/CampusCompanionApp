@@ -1,4 +1,4 @@
-package com.CampusCompanion.backend.service;
+package com.campuscompanion.backend.service;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

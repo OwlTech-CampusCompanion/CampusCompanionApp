@@ -1,4 +1,4 @@
-package com.CampusCompanion.backend;
+package com.campuscompanion.backend;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

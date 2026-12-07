@@ -1,6 +1,6 @@
-package com.CampusCompanion.backend.repository;
+package com.campuscompanion.backend.repository;
 
-import com.CampusCompanion.backend.model.DiningLocation;
+import com.campuscompanion.backend.model.DiningLocation;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.UUID;

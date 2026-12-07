@@ -1,4 +1,4 @@
-package com.CampusCompanion.backend.dto;
+package com.campuscompanion.backend.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 

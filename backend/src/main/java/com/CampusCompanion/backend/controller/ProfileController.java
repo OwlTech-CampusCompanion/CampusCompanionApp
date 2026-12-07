@@ -1,10 +1,10 @@
-package com.CampusCompanion.backend.controller;
+package com.campuscompanion.backend.controller;
 
-import com.CampusCompanion.backend.dto.BuildingDtos.BuildingSummary;
-import com.CampusCompanion.backend.dto.EventDtos.EventResponse;
-import com.CampusCompanion.backend.model.User;
-import com.CampusCompanion.backend.service.EventService;
-import com.CampusCompanion.backend.service.FavoriteService;
+import com.campuscompanion.backend.dto.BuildingDtos.BuildingSummary;
+import com.campuscompanion.backend.dto.EventDtos.EventResponse;
+import com.campuscompanion.backend.model.User;
+import com.campuscompanion.backend.service.EventService;
+import com.campuscompanion.backend.service.FavoriteService;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;

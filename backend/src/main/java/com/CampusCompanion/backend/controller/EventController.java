@@ -1,8 +1,8 @@
-package com.CampusCompanion.backend.controller;
+package com.campuscompanion.backend.controller;
 
-import com.CampusCompanion.backend.dto.EventDtos.*;
-import com.CampusCompanion.backend.model.User;
-import com.CampusCompanion.backend.service.EventService;
+import com.campuscompanion.backend.dto.EventDtos.*;
+import com.campuscompanion.backend.model.User;
+import com.campuscompanion.backend.service.EventService;
 import jakarta.validation.Valid;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.HttpStatus;

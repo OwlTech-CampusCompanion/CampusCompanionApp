@@ -1,7 +1,7 @@
-package com.CampusCompanion.backend.controller;
+package com.campuscompanion.backend.controller;
 
-import com.CampusCompanion.backend.dto.BuildingDtos.*;
-import com.CampusCompanion.backend.service.BuildingService;
+import com.campuscompanion.backend.dto.BuildingDtos.*;
+import com.campuscompanion.backend.service.BuildingService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

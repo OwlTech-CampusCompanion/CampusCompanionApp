@@ -1,4 +1,4 @@
-package com.CampusCompanion.backend.exception;
+package com.campuscompanion.backend.exception;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;

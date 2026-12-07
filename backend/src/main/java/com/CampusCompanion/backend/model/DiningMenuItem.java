@@ -1,4 +1,4 @@
-package com.CampusCompanion.backend.model;
+package com.campuscompanion.backend.model;
 
 import jakarta.persistence.*;
 

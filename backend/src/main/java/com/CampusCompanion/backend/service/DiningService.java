@@ -1,12 +1,12 @@
-package com.CampusCompanion.backend.service;
+package com.campuscompanion.backend.service;
 
-import com.CampusCompanion.backend.dto.DiningDtos.*;
-import com.CampusCompanion.backend.exception.ApiException;
-import com.CampusCompanion.backend.model.Building;
-import com.CampusCompanion.backend.model.DiningLocation;
-import com.CampusCompanion.backend.repository.BuildingRepository;
-import com.CampusCompanion.backend.repository.DiningLocationRepository;
-import com.CampusCompanion.backend.repository.DiningMenuItemRepository;
+import com.campuscompanion.backend.dto.DiningDtos.*;
+import com.campuscompanion.backend.exception.ApiException;
+import com.campuscompanion.backend.model.Building;
+import com.campuscompanion.backend.model.DiningLocation;
+import com.campuscompanion.backend.repository.BuildingRepository;
+import com.campuscompanion.backend.repository.DiningLocationRepository;
+import com.campuscompanion.backend.repository.DiningMenuItemRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
@@ -56,6 +56,7 @@ public class DiningService {
                 b == null ? null : b.getName(),
                 b == null ? null : b.getLatitude(),
                 b == null ? null : b.getLongitude(),
+                d.getImageUrl(),
                 d.getHours());
     }
 }
