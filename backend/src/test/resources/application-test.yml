@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/campus_companion_test
+app:
+  rate-limit:
+    auth-per-minute: 1000
+    general-per-minute: 100000
+dining:
+  import:
+    enabled: false
+shuttle:
+  live:
+    enabled: false
