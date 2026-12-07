@@ -1,6 +1,6 @@
-package com.campuscompanion.backend.security;
+package com.CampusCompanion.backend.security;
 
-import com.campuscompanion.backend.model.User;
+import com.CampusCompanion.backend.model.User;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
 import org.springframework.beans.factory.annotation.Value;

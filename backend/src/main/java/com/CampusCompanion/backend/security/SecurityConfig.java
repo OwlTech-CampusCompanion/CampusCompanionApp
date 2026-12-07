@@ -1,6 +1,6 @@
-package com.campuscompanion.backend.security;
+package com.CampusCompanion.backend.security;
 
-import com.campuscompanion.backend.repository.UserRepository;
+import com.CampusCompanion.backend.repository.UserRepository;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.MediaType;

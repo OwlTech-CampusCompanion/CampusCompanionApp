@@ -1,7 +1,7 @@
-package com.campuscompanion.backend.controller;
+package com.CampusCompanion.backend.controller;
 
-import com.campuscompanion.backend.dto.AuthDtos.*;
-import com.campuscompanion.backend.service.AuthService;
+import com.CampusCompanion.backend.dto.AuthDtos.*;
+import com.CampusCompanion.backend.service.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
