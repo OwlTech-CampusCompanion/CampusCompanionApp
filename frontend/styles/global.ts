@@ -454,22 +454,25 @@ export const globalStyles = StyleSheet.create({
     },
 
     mapPress: {
-        borderRadius: 16,
-        backgroundColor: "black",
-        width: 90,
-        height: 40,
+    borderRadius: 16,
+    backgroundColor: "black",
+    width: 90,
+    height: 40,
+    justifyContent: "center",
+    alignItems: "center",
+    paddingHorizontal: 4,
 
-        // iOS shadow
-        shadowColor: "#000000",
-        shadowOffset: {
-            width: 0,
-            height: 6,
-        },
-        shadowOpacity: 0.12,
-        shadowRadius: 6,
+    // iOS shadow
+    shadowColor: "#000000",
+    shadowOffset: {
+        width: 0,
+        height: 6,
+    },
+    shadowOpacity: 0.12,
+    shadowRadius: 6,
 
-        // Andriod shadow
-        elevation: 6,
+    // Android shadow
+    elevation: 6,
     },
 
     mapButtons: {
@@ -483,6 +486,15 @@ export const globalStyles = StyleSheet.create({
         fontWeight: "bold",
         color: "black",
     },
+
+    mapStopsText: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: "white",
+    textAlign: "center",
+    width: "100%",
+    includeFontPadding: false,
+    },  
 
     pressMap: {
         width: "100%",
