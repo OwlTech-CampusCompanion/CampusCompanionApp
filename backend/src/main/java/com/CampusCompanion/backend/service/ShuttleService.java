@@ -1,6 +1,6 @@
-package com.campuscompanion.backend.service;
+package com.CampusCompanion.backend.service;
 
-import com.campuscompanion.backend.dto.ShuttleDtos.*;
+import com.CampusCompanion.backend.dto.ShuttleDtos.*;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowCallbackHandler;
 import org.springframework.stereotype.Service;

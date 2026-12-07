@@ -1,11 +1,11 @@
-package com.campuscompanion.backend.service;
+package com.CampusCompanion.backend.service;
 
-import com.campuscompanion.backend.dto.BuildingDtos.*;
-import com.campuscompanion.backend.exception.ApiException;
-import com.campuscompanion.backend.model.Building;
-import com.campuscompanion.backend.model.BuildingInfoItem;
-import com.campuscompanion.backend.repository.BuildingInfoItemRepository;
-import com.campuscompanion.backend.repository.BuildingRepository;
+import com.CampusCompanion.backend.dto.BuildingDtos.*;
+import com.CampusCompanion.backend.exception.ApiException;
+import com.CampusCompanion.backend.model.Building;
+import com.CampusCompanion.backend.model.BuildingInfoItem;
+import com.CampusCompanion.backend.repository.BuildingInfoItemRepository;
+import com.CampusCompanion.backend.repository.BuildingRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 

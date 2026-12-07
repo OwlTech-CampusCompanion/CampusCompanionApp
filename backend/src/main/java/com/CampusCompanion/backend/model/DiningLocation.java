@@ -1,4 +1,4 @@
-package com.campuscompanion.backend.model;
+package com.CampusCompanion.backend.model;
 
 import jakarta.persistence.*;
 import org.hibernate.annotations.JdbcTypeCode;

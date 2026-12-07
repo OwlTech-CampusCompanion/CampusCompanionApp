@@ -1,8 +1,8 @@
-package com.campuscompanion.backend.controller;
+package com.CampusCompanion.backend.controller;
 
-import com.campuscompanion.backend.dto.AuthDtos.UserResponse;
-import com.campuscompanion.backend.model.User;
-import com.campuscompanion.backend.service.AuthService;
+import com.CampusCompanion.backend.dto.AuthDtos.UserResponse;
+import com.CampusCompanion.backend.model.User;
+import com.CampusCompanion.backend.service.AuthService;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

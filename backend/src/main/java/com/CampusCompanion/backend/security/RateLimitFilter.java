@@ -1,4 +1,4 @@
-package com.campuscompanion.backend.security;
+package com.CampusCompanion.backend.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

@@ -1,13 +1,13 @@
-package com.campuscompanion.backend.service;
+package com.CampusCompanion.backend.service;
 
-import com.campuscompanion.backend.exception.ApiException;
-import com.campuscompanion.backend.model.Event;
-import com.campuscompanion.backend.model.Rsvp;
-import com.campuscompanion.backend.model.User;
-import com.campuscompanion.backend.repository.BuildingRepository;
-import com.campuscompanion.backend.repository.EventRepository;
-import com.campuscompanion.backend.repository.RsvpRepository;
-import com.campuscompanion.backend.repository.SavedEventRepository;
+import com.CampusCompanion.backend.exception.ApiException;
+import com.CampusCompanion.backend.model.Event;
+import com.CampusCompanion.backend.model.Rsvp;
+import com.CampusCompanion.backend.model.User;
+import com.CampusCompanion.backend.repository.BuildingRepository;
+import com.CampusCompanion.backend.repository.EventRepository;
+import com.CampusCompanion.backend.repository.RsvpRepository;
+import com.CampusCompanion.backend.repository.SavedEventRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpStatus;

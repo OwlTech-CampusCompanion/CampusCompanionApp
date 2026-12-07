@@ -1,6 +1,6 @@
-package com.campuscompanion.backend.repository;
+package com.CampusCompanion.backend.repository;
 
-import com.campuscompanion.backend.model.BuildingInfoItem;
+import com.CampusCompanion.backend.model.BuildingInfoItem;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.campuscompanion.backend.dto;
+package com.CampusCompanion.backend.dto;
 
 import jakarta.validation.constraints.Future;
 import jakarta.validation.constraints.NotBlank;

@@ -1,7 +1,7 @@
-package com.campuscompanion.backend.controller;
+package com.CampusCompanion.backend.controller;
 
-import com.campuscompanion.backend.dto.ShuttleDtos.*;
-import com.campuscompanion.backend.service.ShuttleService;
+import com.CampusCompanion.backend.dto.ShuttleDtos.*;
+import com.CampusCompanion.backend.service.ShuttleService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

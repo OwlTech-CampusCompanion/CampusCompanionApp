@@ -1,12 +1,12 @@
-package com.campuscompanion.backend.service;
+package com.CampusCompanion.backend.service;
 
-import com.campuscompanion.backend.dto.BuildingDtos.BuildingSummary;
-import com.campuscompanion.backend.exception.ApiException;
-import com.campuscompanion.backend.model.Building;
-import com.campuscompanion.backend.model.FavoriteLocation;
-import com.campuscompanion.backend.model.User;
-import com.campuscompanion.backend.repository.BuildingRepository;
-import com.campuscompanion.backend.repository.FavoriteLocationRepository;
+import com.CampusCompanion.backend.dto.BuildingDtos.BuildingSummary;
+import com.CampusCompanion.backend.exception.ApiException;
+import com.CampusCompanion.backend.model.Building;
+import com.CampusCompanion.backend.model.FavoriteLocation;
+import com.CampusCompanion.backend.model.User;
+import com.CampusCompanion.backend.repository.BuildingRepository;
+import com.CampusCompanion.backend.repository.FavoriteLocationRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

@@ -1,7 +1,7 @@
-package com.campuscompanion.backend.controller;
+package com.CampusCompanion.backend.controller;
 
-import com.campuscompanion.backend.dto.DiningDtos.*;
-import com.campuscompanion.backend.service.DiningService;
+import com.CampusCompanion.backend.dto.DiningDtos.*;
+import com.CampusCompanion.backend.service.DiningService;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.web.bind.annotation.*;
 
